@@ -1,0 +1,12 @@
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\TaskManager.Api.exe
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\appsettings.Development.json
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\appsettings.json
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\TaskManager.Api.dll
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\TaskManager.Api.deps.json
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\TaskManager.Api.runtimeconfig.json
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\TaskManager.Api.pdb
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\Microsoft.OpenApi.dll
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\muska\Documents\TaskManager.Api\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
